@@ -1,15 +1,8 @@
-<<<<<<< HEAD
 From 1de79e4f079fe96aca31d1985eae9e0f3ad1170e Mon Sep 17 00:00:00 2001
 From: Lukas Janik <janik@acrios.com>
 Date: Fri, 28 Feb 2025 15:27:50 +0100
 Subject: [PATCH 3/6] Add missing cstdint includes
-=======
-From ba4fb15dba8f586caf4775b876f535ed9bb63ce1 Mon Sep 17 00:00:00 2001
-From: Lukas Janik <janik@acrios.com>
-Date: Fri, 28 Feb 2025 15:27:50 +0100
-Subject: [PATCH] Add missing cstdint includes
->>>>>>> 64c56d3 (nxp-nfc: Checkout to NCI2.0_PN7160, add patches)
-
+Upstream-Status: Pending
 ---
  src/nfcandroid_nfc_hidlimpl/halimpl/utils/NfccPowerTracker.h | 1 +
  src/nfcandroid_nfc_hidlimpl/halimpl/utils/NxpNfcCapability.h | 2 ++
@@ -83,9 +76,5 @@ index f4bcdec..7b928a2 100644
  #include <string>
  #include <vector>
 -- 
-<<<<<<< HEAD
 2.50.1
-=======
-2.48.1
->>>>>>> 64c56d3 (nxp-nfc: Checkout to NCI2.0_PN7160, add patches)
 
