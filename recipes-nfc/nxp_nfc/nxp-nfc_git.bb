@@ -14,4 +14,4 @@ SRCREV = "d5af4ef88244b9f962986b39eb4126a8c1c0aead"
 
 inherit autotools pkgconfig lib_package
 
-S = "${WORKDIR}/git"
+S = "${UNPACKDIR}/${BP}"
